@@ -35,8 +35,6 @@ public class Playerhealth : MonoBehaviour
     }
 }
 
-
-
     void TryTakeDamage()
     {
         if (canTakeDamage && currentHealth > 0)
