@@ -38,20 +38,15 @@ public class Bala : MonoBehaviour
             Destroy(gameObject);
         }
 
-        if (other.CompareTag("Covertura"))
-        {
-            Destroy(gameObject);
-        }
-
         if (other.CompareTag("Bala"))
         {
             //other.GetComponent<Bala_Enemiga_1>().TomarDaño(daño);
             Destroy(gameObject);
         }
 
-        if (other.CompareTag("Bala_Pesada"))
-        {
-            Destroy(gameObject);
-        }
+        //if (other.CompareTag("Bala_Pesada"))
+        //{
+            //Destroy(gameObject);
+        //}
     }
 }

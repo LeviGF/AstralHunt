@@ -3,15 +3,15 @@ using UnityEngine.SceneManagement;
 
 public class Enemy_Life : MonoBehaviour
 {
-    [SerializeField] private float vidaMax; //Vima maxima del jugador
-    private float vida; //Vida actual del jugador
+    [SerializeField] private float vidaMax; 
+    //private float vida; 
 
-    public string desbloquear;
+    //public string desbloquear;
 
 
     private void Start()
     {
-        vida = vidaMax;
+        //vida = vidaMax;
     }
 
     public void TomarDaño(float CantidadDano)
@@ -30,6 +30,6 @@ public class Enemy_Life : MonoBehaviour
     {
         Destroy(gameObject);
 
-        SceneManager.LoadScene(desbloquear);
+        //SceneManager.LoadScene(desbloquear);
     }
 }
