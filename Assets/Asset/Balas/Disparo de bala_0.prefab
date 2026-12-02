@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 5455004873890718802}
   m_Layer: 0
   m_Name: Disparo de bala_0
-  m_TagString: Untagged
+  m_TagString: Bala
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

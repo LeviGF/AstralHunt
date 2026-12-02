@@ -15,15 +15,30 @@ public class CambioMundos : MonoBehaviour
     public float duraccion = 0.3f; //tiempo en el cual dura la pantalla en negro
     private bool enTrasicion = false; //Variable si es que esta en trasicion
 
+    //Effecto De Sonido
+    public GameObject SoundEffectCambio;
+
     //private Rigidbody2D rb;
+
+    private void Start()
+    {
+        SoundEffectCambio.SetActive(false);
+    }
+
     public void Update()
     {
         if (Input.GetKeyDown(KeyCode.E) && !enTrasicion)
         {
             StartCoroutine(Transicion());
+            SEM();
             //TP();
             
         }
+        //if (!Input.GetKeyDown(KeyCode.E) && enTrasicion)
+        //{
+        //SEMSTOP();
+        //}
+        //SEMSTOP();
     }
 
     private void TP()
@@ -73,6 +88,16 @@ public class CambioMundos : MonoBehaviour
         colorActual.a = fin;
         imagenEnNegro.color = colorActual;
 
+    }
+
+    private void SEM()
+    {
+        SoundEffectCambio.SetActive(true);
+    }
+
+    private void SEMSTOP()
+    {
+        SoundEffectCambio.SetActive(false);
     }
 
 }
