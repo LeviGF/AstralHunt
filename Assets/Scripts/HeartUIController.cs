@@ -3,18 +3,18 @@ using UnityEngine.UI;
 
 public class HeartUIController : MonoBehaviour
 {
-    public Image[] heartImages;       //  4 corazones en la UI
-    public Sprite[] heartSprites;     // Los sprites de la animación (del lleno al vacío)
+    public Image[] heartImages;       //  4 corazones en el UI
+    public Sprite[] heartSprites;     // Los sprites de la animación (de lleno a vacío)
 
     public void UpdateHearts(int currentHealth, int maxHealthPerHeart = 4)
     {
-        // currentHealth representa la vida total numérica del jugador
+        // currentHealth representa la vida total
         for (int i = 0; i < heartImages.Length; i++)
         {
-            // Calculamos qué sprite le toca a cada corazón individualmente
+            // Calcula el sprite que toca a cada corazón individualmente
             int spriteIndex = Mathf.Clamp(maxHealthPerHeart - (currentHealth - (i * maxHealthPerHeart)), 0, heartSprites.Length - 1);
             
-            // Si el corazón ya pasó su vida, se queda vacío; si no, muestra su estado actual
+            // Si el corazón ya pasó su vida se queda vacío si no muestra su estado actual
             if (currentHealth <= i * maxHealthPerHeart)
             {
                 heartImages[i].sprite = heartSprites[heartSprites.Length - 1]; // Corazón vacío

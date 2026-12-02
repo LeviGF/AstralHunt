@@ -8,7 +8,7 @@ public class Playerhealth : MonoBehaviour
     private int currentHealth;
     
     [Header("Cooldown")]
-    public float damageCooldown = 1f; // 1 segundo de cooldown por daño recibido
+    public float damageCooldown = 1f; // 1 segundo de cd por daño recibido
     private bool canTakeDamage = true;
 
     // Referencia al script que actualiza los sprites en la UI
@@ -16,17 +16,17 @@ public class Playerhealth : MonoBehaviour
 
     void Start()
 {
-    currentHealth = maxHealth; // Esto asegura que empiece con los 16 puntos de vida
+    currentHealth = maxHealth; // empieza con 16 de vida
     if (heartUI != null)
     {
         heartUI.UpdateHearts(currentHealth, 4);
     }
 }
 
-    // Detectar colisión con el enemigo por físicas (Collider 2D)
+    // Detectar colider 2d
     private void OnCollisionStay2D(Collision2D collision)
 {
-    // Esto imprimirá en la consola de Unity cada objeto exacto con el que choca el jugador
+    // consola
     Debug.Log("¡Colisión detectada con: " + collision.gameObject.name + " | Tag: " + collision.gameObject.tag);
 
     if (collision.gameObject.CompareTag("Enemy"))
@@ -43,13 +43,13 @@ public class Playerhealth : MonoBehaviour
         {
             currentHealth--;
             
-            // Actualizar la interfaz visual de los corazones
+            // Actualizar la interfaz de los corazones
             if (heartUI != null)
             {
                 heartUI.UpdateHearts(currentHealth);
             }
 
-            // Iniciar el cooldown de 1 segundo
+            // Iniciar el cd de 1 segundo
             StartCoroutine(DamageCooldownRoutine());
 
             if (currentHealth <= 0)
@@ -69,6 +69,6 @@ public class Playerhealth : MonoBehaviour
     void Die()
     {
         Debug.Log("El jugador ha muerto.");
-        //puedes reiniciar la escena
+        
     }
 }
