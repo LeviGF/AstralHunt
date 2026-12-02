@@ -17,6 +17,8 @@ public class CambioMundos : MonoBehaviour
 
     //Effecto De Sonido
     public GameObject SoundEffectCambio;
+    //public GameObject mundo;
+    //public GameObject mundoAstral;
 
     //private Rigidbody2D rb;
 

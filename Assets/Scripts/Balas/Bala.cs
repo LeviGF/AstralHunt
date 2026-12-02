@@ -34,6 +34,7 @@ public class Bala : MonoBehaviour
         if (other.CompareTag("Enemy"))
         {
             other.GetComponent<Enemy_Life>().TomarDaño(damageo);
+            //other.GetComponent<BossLife>().TomarDañoBoss(damageo);
 
             Destroy(gameObject);
         }
@@ -43,6 +44,8 @@ public class Bala : MonoBehaviour
             //other.GetComponent<Bala_Enemiga_1>().TomarDaño(daño);
             Destroy(gameObject);
         }
+
+
 
         //if (other.CompareTag("Bala_Pesada"))
         //{

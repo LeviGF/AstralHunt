@@ -6,7 +6,7 @@ public class Enemy_Life : MonoBehaviour
     [SerializeField] private float vidaMax; 
     //private float vida; 
 
-    //public string desbloquear;
+    public string desbloquear;
 
 
     private void Start()
@@ -30,6 +30,6 @@ public class Enemy_Life : MonoBehaviour
     {
         Destroy(gameObject);
 
-        //SceneManager.LoadScene(desbloquear);
+        SceneManager.LoadScene(desbloquear);
     }
 }

@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections;
+using UnityEngine.SceneManagement;
 
 public class Playerhealth : MonoBehaviour
 {
@@ -13,6 +14,8 @@ public class Playerhealth : MonoBehaviour
 
     // Referencia al script que actualiza los sprites en la UI
     public HeartUIController heartUI;
+
+    public string scenaAlMorir;
 
     void Start()
 {
@@ -67,6 +70,7 @@ public class Playerhealth : MonoBehaviour
     void Die()
     {
         Debug.Log("El jugador ha muerto.");
+        SceneManager.LoadScene(scenaAlMorir);
         //puedes reiniciar la escena
     }
 }
